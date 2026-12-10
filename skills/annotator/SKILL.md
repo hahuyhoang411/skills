@@ -34,7 +34,7 @@ Write `passes.json` before `annotations.json`. A figure counts as viewed only af
 - Text anchor: verbatim 3-8 words (PDF: 6-20) from one paragraph. Fix every unresolved anchor.
 - Figure note: `figure` + `box` [x,y,w,h] in 0-1 of the viewed image; `frame` for GIF/video; omit `box` only when no region is meaningful.
 - Unique `key`; `links` between related notes; `pri:"high"` for the 5-10 decisive notes.
-- Own words, English unless asked. Separate source fact from inference. Critique evidence, not people.
+- Own words. Write notes in English by default, or in the language the user asks for. Separate source fact from inference. Critique evidence, not people.
 - Schemas: `references/web-annotation-schema.md`, `references/pdf-annotation-schema.md`; examples in `assets/`.
 
 ## 4. Build

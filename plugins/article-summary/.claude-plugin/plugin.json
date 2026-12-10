@@ -1,0 +1,11 @@
+{
+  "name": "article-summary",
+  "version": "1.1.0",
+  "description": "Concise, faithful summaries of articles and documents that keep the author's key insights. English by default, any language on request.",
+  "author": {
+    "name": "hahuyhoang411"
+  },
+  "keywords": ["summary", "articles", "research"],
+  "license": "MIT",
+  "repository": "https://github.com/hahuyhoang411/skills"
+}

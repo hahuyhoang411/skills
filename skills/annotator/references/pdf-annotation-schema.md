@@ -4,7 +4,7 @@
 {
   "paper": {"title": "Full paper title"},
   "reviewer": "Claude",
-  "lang": "en",                      // default "en"; "vi" for Vietnamese labels, legend, cover text
+  "lang": "en",                      // default "en"; "vi" for Vietnamese labels; any other code gets English labels
   "pass1": {
     "category": "...", "context": "...", "correctness": "...",
     "contributions": "...", "clarity": "...",

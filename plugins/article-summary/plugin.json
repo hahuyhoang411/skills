@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "article-summary",
+  "version": "1.1.0",
+  "description": "Concise, faithful summaries of articles and documents that keep the author's key insights. English by default, any language on request."
+}

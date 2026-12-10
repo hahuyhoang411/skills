@@ -11,8 +11,16 @@
       "skills": [
         "./skills/annotator"
       ],
-      "strict": false,
-      "version": "0.2.0"
+      "version": "0.2.1"
+    },
+    {
+      "name": "article-summary",
+      "source": "./",
+      "description": "Concise, faithful summaries of articles and documents. English by default, any language on request.",
+      "skills": [
+        "./skills/article-summary"
+      ],
+      "version": "1.1.0"
     }
   ],
   "metadata": {

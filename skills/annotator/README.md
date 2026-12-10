@@ -7,7 +7,7 @@ Reads a PDF or web page with Keshav's three-pass method and returns ONE annotate
 2. Attach the file:
    - **PDF:** attach it.
    - **Web page:** save it as one `.html` with the [SingleFile extension](https://chromewebstore.google.com/detail/singlefile/mpiodijhokgodhhofbcjdecpffjipkle?hl=en) (install, open the page, click the SingleFile icon), then attach the `.html`. A "Webpage, complete" `.zip` also works.
-3. Say `annotate this`. Optional: state your purpose (literature review, reuse the method, journal club).
+3. Say `annotate this`. Optional: state your purpose (literature review, reuse the method, journal club). Notes are in English by default. Name another language to get notes in that one.
 4. Download `<name>_annotated.pdf` / `<name>_annotated.html`.
 
 ## What you get

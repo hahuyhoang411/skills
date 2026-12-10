@@ -1,0 +1,21 @@
+{
+  "name": "article-summary",
+  "version": "1.1.0",
+  "description": "Concise, faithful summaries of articles and documents that keep the author's key insights. English by default, any language on request.",
+  "author": {
+    "name": "hahuyhoang411"
+  },
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Article Summary",
+    "shortDescription": "Faithful, concise summaries",
+    "longDescription": "Summarizes an attached file or pasted text into a short title and numbered one-sentence points. Keeps the author's arguments, caveats and hidden gems, adds nothing the source does not say. English by default, any language on request.",
+    "developerName": "hahuyhoang411",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Summarize the attached file."
+  },
+  "keywords": ["summary", "articles", "research"],
+  "license": "MIT",
+  "repository": "https://github.com/hahuyhoang411/skills"
+}

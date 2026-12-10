@@ -172,7 +172,7 @@ def main():
         gates.report(e1 + e2, w1 + w2)
         if e1 or e2:
             sys.exit(1)
-    lang = spec.get("lang", "en"); S = STR.get(lang, STR["vi"]); tl = 1 if lang == "vi" else 2; td = 3 if lang == "vi" else 4
+    lang = spec.get("lang", "en"); S = STR.get(lang, STR["en"]); tl = 1 if lang == "vi" else 2; td = 3 if lang == "vi" else 4
     fonts = find_font(opt("--font"))
     reviewer = spec.get("reviewer", "Annotator")
     src = pymupdf.open(src_path); N = len(src)

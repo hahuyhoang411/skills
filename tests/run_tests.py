@@ -344,9 +344,15 @@ def t_frontmatter_strict_yaml():
 
 @test
 def t_manifests_aligned_and_build_zip_layout():
-    ms = [json.loads((PKG / p).read_text()) for p in (".claude-plugin/plugin.json", ".codex-plugin/plugin.json", "plugin.json")]
-    mk = json.loads((PKG / ".claude-plugin/marketplace.json").read_text())["plugins"][0]
-    assert {m["name"] for m in ms} == {"annotator"} and len({m["version"] for m in ms} | {mk["version"]}) == 1
+    # A root plugin.json next to marketplace entries that list skills makes Claude Code refuse to load them.
+    assert not (PKG / ".claude-plugin/plugin.json").exists() and not (PKG / "plugin.json").exists()
+    market = {e["name"]: e for e in json.loads((PKG / ".claude-plugin/marketplace.json").read_text())["plugins"]}
+    plugins = sorted(d.name for d in (PKG / "plugins").iterdir())
+    assert sorted(market) == plugins, (sorted(market), plugins)
+    for name in plugins:
+        ms = [json.loads((PKG / "plugins" / name / p).read_text()) for p in (".claude-plugin/plugin.json", ".codex-plugin/plugin.json", "plugin.json")]
+        assert {m["name"] for m in ms} == {name} and len({m["version"] for m in ms} | {market[name]["version"]}) == 1, name
+        assert market[name]["skills"] == [f"./skills/{name}"] and (PKG / "skills" / name / "SKILL.md").exists(), name
     work = TMP / "repo_copy"; shutil.copytree(PKG, work, ignore=shutil.ignore_patterns("dist", "__pycache__", ".git"))
     r = subprocess.run(["sh", "scripts/build.sh"], cwd=work, capture_output=True, text=True); assert r.returncode == 0, r.stdout + r.stderr
     names = set(zipfile.ZipFile(work / "dist" / "annotator.zip").namelist())
@@ -354,8 +360,13 @@ def t_manifests_aligned_and_build_zip_layout():
                  "annotator/.claude-plugin/plugin.json", "annotator/scripts/preflight.py", "annotator/scripts/web/static_engine.py"):
         assert need in names, need
     assert not any("/tests/" in n or "__pycache__" in n for n in names)
+    for name in plugins:
+        names = set(zipfile.ZipFile(work / "dist" / f"{name}.zip").namelist())
+        for need in ("SKILL.md", f"skills/{name}/SKILL.md", "plugin.json", ".codex-plugin/plugin.json", ".claude-plugin/plugin.json"):
+            assert f"{name}/{need}" in names, (name, need)
     # version mismatch must fail the build
-    j = json.loads((work / "plugin.json").read_text()); j["version"] = "9.9.9"; (work / "plugin.json").write_text(json.dumps(j))
+    mf = work / "plugins" / "annotator" / "plugin.json"
+    j = json.loads(mf.read_text()); j["version"] = "9.9.9"; mf.write_text(json.dumps(j))
     assert subprocess.run(["sh", "scripts/build.sh"], cwd=work, capture_output=True).returncode != 0
 
 

@@ -1,0 +1,25 @@
+{
+  "name": "daily-lesson",
+  "version": "1.0.0",
+  "description": "A short daily lesson of useful ideas from one topic, with a quiz. English by default, any language on request.",
+  "author": {
+    "name": "hahuyhoang411"
+  },
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Daily Lesson",
+    "shortDescription": "Learn a few useful ideas a day",
+    "longDescription": "Teaches 5 to 10 useful ideas from one topic in plain words, each with an example, a source and one thing to try. Ends with 3 questions.",
+    "developerName": "hahuyhoang411",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Teach me today's lesson."
+  },
+  "keywords": [
+    "learning",
+    "mental-models",
+    "quiz"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/hahuyhoang411/skills"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "prompt-refiner",
+  "version": "1.0.0",
+  "description": "Turns a rough idea or draft into one clear instruction for an AI assistant.",
+  "author": {
+    "name": "hahuyhoang411"
+  },
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Prompt Refiner",
+    "shortDescription": "Make a rough prompt clear",
+    "longDescription": "Paste a rough idea or draft and get back one clear paragraph you can paste into any AI. It keeps your goal and invents nothing.",
+    "developerName": "hahuyhoang411",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Refine this prompt:"
+  },
+  "keywords": [
+    "prompt",
+    "writing",
+    "instructions"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/hahuyhoang411/skills"
+}

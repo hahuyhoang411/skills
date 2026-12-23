@@ -21,6 +21,24 @@
         "./skills/article-summary"
       ],
       "version": "1.1.0"
+    },
+    {
+      "name": "daily-lesson",
+      "source": "./",
+      "description": "A short daily lesson of useful ideas from one topic, with a quiz. English by default, any language on request.",
+      "skills": [
+        "./skills/daily-lesson"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "name": "prompt-refiner",
+      "source": "./",
+      "description": "Turns a rough idea or draft into one clear instruction for an AI assistant.",
+      "skills": [
+        "./skills/prompt-refiner"
+      ],
+      "version": "1.0.0"
     }
   ],
   "metadata": {

@@ -37,7 +37,7 @@ for P in plugins/*/; do
 done
 # Gemini refuses skills that contain scripts, so its annotator is instructions plus the shared reading method.
 mkdir -p "$T/annotator-gemini/references"
-cp gemini/annotator-gemini/SKILL.md "$T/annotator-gemini/"
+cp skills/annotator/references/gemini-skill.md "$T/annotator-gemini/SKILL.md"
 cp skills/annotator/references/keshav-three-pass.md "$T/annotator-gemini/references/"
 (cd "$T" && zip -qrX "$OLDPWD/dist/annotator-gemini.zip" annotator-gemini)
 echo "built dist/annotator-gemini.zip"

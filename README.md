@@ -1,6 +1,6 @@
 # Skills
 
-Ready-made instructions that teach an AI assistant to do one job well. They work in Claude, ChatGPT and coding agents such as Claude Code and Codex.
+Ready-made instructions that teach an AI assistant to do one job well. They work in Claude, ChatGPT, Gemini and coding agents such as Claude Code and Codex.
 
 | Skill | What it does | Download |
 |---|---|---|
@@ -25,6 +25,14 @@ Click a skill's name to see how to use it.
 2. Go to **Plugins → Add → Upload plugin archive** and choose the `.zip`. This needs a plan with Plugins.
 3. Open a new chat and type `@` and the skill name, for example `@daily-lesson`.
 
+### Gemini (website)
+
+1. Download the skill's `.zip` from the table.
+2. Go to [gemini.google.com/skills](https://gemini.google.com/skills), press **+**, then **Upload**, and choose the `.zip`. Press **Create**.
+3. Open a new chat, type `@` and pick the skill.
+
+`annotator` does not fully work in Gemini: it cannot run the skill's code, so you get notes in the chat instead of a marked-up file.
+
 ### Coding agents (for developers)
 
 Claude Code:
@@ -44,6 +52,7 @@ npx skills add hahuyhoang411/skills
 
 - **Claude:** upload the new `.zip`.
 - **ChatGPT:** open the plugin, choose **Upload new version**, then pick the new `.zip`.
+- **Gemini:** delete the old skill, then upload the new `.zip`.
 - **Claude Code:** run `/plugin marketplace update hahuyhoang411-skills`, then `/plugin update <skill>@hahuyhoang411-skills`, then restart.
 - **npx:** run the install command again.
 

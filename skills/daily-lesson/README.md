@@ -4,7 +4,7 @@ Teaches you 5 to 10 useful ideas from one topic, then asks 3 questions.
 
 ## Use
 
-1. Start a new chat. Claude: type `/daily-lesson`. ChatGPT: type `@daily-lesson`.
+1. Start a new chat. Claude: type `/daily-lesson`. ChatGPT or Gemini: type `@daily-lesson`.
 2. Say `teach me`, or name a topic: `teach me negotiation`.
 3. Answer the questions. Then say `quiz me`, `review` or `what next?`.
 

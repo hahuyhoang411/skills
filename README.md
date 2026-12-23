@@ -31,7 +31,7 @@ Click a skill's name to see how to use it.
 2. Go to [gemini.google.com/skills](https://gemini.google.com/skills), press **+**, then **Upload**, and choose the `.zip`. Press **Create**.
 3. Open a new chat, type `@` and pick the skill.
 
-`annotator` does not fully work in Gemini: it cannot run the skill's code, so you get notes in the chat instead of a marked-up file.
+For marking up a PDF, use [annotator-gemini.zip](https://github.com/hahuyhoang411/skills/raw/main/dist/annotator-gemini.zip) instead of `annotator`, because Gemini does not accept skills that contain code. Attach your PDF, type `@annotator-gemini annotate this`, and when Gemini answers, reply `make the PDF`. It works on PDFs only, not saved web pages.
 
 ### Coding agents (for developers)
 

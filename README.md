@@ -6,7 +6,7 @@ Ready-made instructions that teach an AI assistant to do one job well. They work
 |---|---|---|
 | [annotator](skills/annotator/README.md) | Highlights a PDF or saved web page with color-coded notes. | [annotator.zip](https://github.com/hahuyhoang411/skills/raw/main/dist/annotator.zip) |
 | [article-summary](skills/article-summary/README.md) | Turns an article or file into short numbered points. | [article-summary.zip](https://github.com/hahuyhoang411/skills/raw/main/dist/article-summary.zip) |
-| [daily-lesson](skills/daily-lesson/README.md) | Teaches you a few useful ideas, then quizzes you. | [daily-lesson.zip](https://github.com/hahuyhoang411/skills/raw/main/dist/daily-lesson.zip) |
+| [daily-terms](skills/daily-terms/README.md) | Teaches you a few useful ideas, then quizzes you. | [daily-terms.zip](https://github.com/hahuyhoang411/skills/raw/main/dist/daily-terms.zip) |
 | [prompt-refiner](skills/prompt-refiner/README.md) | Turns a rough idea into a clear instruction for an AI. | [prompt-refiner.zip](https://github.com/hahuyhoang411/skills/raw/main/dist/prompt-refiner.zip) |
 
 Click a skill's name to see how to use it.
@@ -17,13 +17,13 @@ Click a skill's name to see how to use it.
 
 1. Download the skill's `.zip` from the table.
 2. Go to **Plugins → Add → Upload plugin** and choose the `.zip`.
-3. Open a new chat and type `/` and the skill name, for example `/daily-lesson`.
+3. Open a new chat and type `/` and the skill name, for example `/daily-terms`.
 
 ### ChatGPT
 
 1. Download the skill's `.zip` from the table.
 2. Go to **Plugins → Add → Upload plugin archive** and choose the `.zip`. This needs a plan with Plugins.
-3. Open a new chat and type `@` and the skill name, for example `@daily-lesson`.
+3. Open a new chat and type `@` and the skill name, for example `@daily-terms`.
 
 ### Gemini (website)
 
@@ -39,7 +39,7 @@ Claude Code:
 
 ```
 /plugin marketplace add hahuyhoang411/skills
-/plugin install daily-lesson@hahuyhoang411-skills
+/plugin install daily-terms@hahuyhoang411-skills
 ```
 
 Codex, Cursor and others (needs Node.js):

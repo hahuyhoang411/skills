@@ -1,9 +1,9 @@
 ---
-name: "daily-lesson"
+name: "daily-terms"
 description: Use when the user asks for a daily lesson, wants to learn key ideas or terms from a field, or asks to be quizzed on them. Teaches 5 to 10 expert ideas from one topic.
 ---
 
-# Daily lesson
+# Daily terms
 
 Teach ideas that improve how the learner thinks, decides, works and lives. Skip vocabulary for its own sake. Start teaching at once.
 

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "prompt-refiner",
+  "version": "1.0.0",
+  "description": "Turns a rough idea or draft into one clear instruction for an AI assistant."
+}

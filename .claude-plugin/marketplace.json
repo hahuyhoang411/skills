@@ -23,11 +23,11 @@
       "version": "1.1.0"
     },
     {
-      "name": "daily-lesson",
+      "name": "daily-terms",
       "source": "./",
       "description": "A short daily lesson of useful ideas from one topic, with a quiz. English by default, any language on request.",
       "skills": [
-        "./skills/daily-lesson"
+        "./skills/daily-terms"
       ],
       "version": "1.0.0"
     },

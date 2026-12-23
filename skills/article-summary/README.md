@@ -4,7 +4,7 @@ Summarizes an attached file or pasted text into a short title and numbered point
 
 ## Use
 
-1. Start a new chat. Claude: type `/article-summary`. ChatGPT: type `@article-summary`.
+1. Start a new chat. Claude: type `/article-summary`. ChatGPT or Gemini: type `@article-summary`.
 2. Attach the file or paste the text.
 3. Say `summarize this`. Add `in Vietnamese`, or any other language, to change the output language.
 

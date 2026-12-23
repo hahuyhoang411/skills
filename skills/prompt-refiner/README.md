@@ -4,7 +4,7 @@ Turns a rough idea into a clear instruction you can paste into any AI.
 
 ## Use
 
-1. Start a new chat. Claude: type `/prompt-refiner`. ChatGPT: type `@prompt-refiner`.
+1. Start a new chat. Claude: type `/prompt-refiner`. ChatGPT or Gemini: type `@prompt-refiner`.
 2. Paste your rough text.
 3. Copy the paragraph you get back.
 
